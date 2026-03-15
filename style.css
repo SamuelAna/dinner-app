@@ -1,0 +1,98 @@
+:root {
+  --image-width: 300px;
+}
+
+/* Colour pallette: https://coolors.co/8cb369-f4e285-f4a259-5b8e7d-bc4b51 */
+
+body{
+  font-family: Arial, sans-serif;
+/*   color: #F4A259;
+  background-color: #5B8E7D; */
+}
+
+h1{
+	font: bold 50px sans-serif;
+}
+/* img{
+	width: var(--image-width);
+} */
+
+#image{
+  width: var(--image-width);
+  height: var(--image-width);
+  border: 2px solid black;
+  font: bold 45px fantasy;
+  text-align: center;
+  border-radius: 15px;
+  /* color: #BC4B51;
+  background-color: #F4E285; */
+}
+
+.container{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 5px
+  /* border: 2px solid red; */
+}
+
+.recipe{
+  width: var(--image-width);
+  height: var(--image-width);
+  border: 2px solid black;
+  font: normal 45px fantasy;
+  /* color: #09d; */
+  text-align: center;
+  justify-content: space-around;
+  /* background-color: #F4E285;
+  color: #BC4B51; */
+ 
+}
+
+.recipe:hover{
+  border: 4px solid black;
+  box-shadow: 0 0 20px rgba(0, 0, 0, .2);
+  font: bold 45px fantasy;
+}
+
+
+/* Button Styling */
+#buttons{
+	/* border: 2px solid red; */
+	flex-direction: row;
+	flex-grow: 4;
+	width:  var(--image-width);
+	justify-content: space-around;
+	gap: 10px
+}
+
+#buttons button {
+    flex: 1; /* tell buttons to grow equally */
+    
+}
+
+#yes{
+  background-color: #8CB369;
+  border: 1px solid black;
+  /* border-radius: 4px; */
+}
+
+#no{
+  background-color: #F4A259;
+
+}
+button{
+  display: flex;
+  flex-wrap: wrap;
+  border: 1px solid black;
+  border-radius: 4px;
+  padding: 15px 32px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 16px;
+  cursor: pointer;
+  color: white;
+}
+
